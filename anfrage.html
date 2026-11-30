@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anfrage · Sternen-Schmiede</title>
+<meta name="description" content="Frag dein Lieblingsstück bei der Sternen-Schmiede an. Preise nennen wir persönlich.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0907">
+<link rel="icon" type="image/png" href="assets/img/stern.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
+</head>
+<body data-page="anfrage">
+<div class="glow" aria-hidden="true"></div>
+<div id="site-header"></div>
+<main>
+<section class="ask" style="padding-top:clamp(150px,24vh,240px)">
+  <div class="ask-grid">
+    <div class="rv"><span class="label">Anfrage</span><h2>Schreib <em class="gold">uns.</em></h2>
+      <div class="note"><p>Möchtest du beraten werden oder hast noch Fragen? Wir freuen uns auf deine Nachricht und melden uns persönlich bei dir.</p>
+      <p>Preise nennen wir bewusst nicht öffentlich: Der Goldpreis schwankt, deshalb rechnen wir dir den aktuellen Preis gern auf Anfrage aus.</p>
+      <p>Gern kommen wir auch mit einer Auswahl zu dir nach Hause.</p>
+      <address class="contact"><a href="mailto:info@sternen-schmiede.de">info@sternen-schmiede.de</a><a href="tel:+4996618129099">09661 – 812 90 99</a><span>Sternen-Schmiede · Dagmar Schmidt</span><span>Lohestraße 17 · 92237 Sulzbach-Rosenberg</span></address></div></div>
+    <form class="form rv d1" id="ask-form" novalidate>
+      <div class="row2"><div class="fld"><label for="n">Name*</label><input id="n" name="name" required autocomplete="name"></div><div class="fld"><label for="e">E-Mail*</label><input id="e" name="email" type="email" required autocomplete="email"></div></div>
+      <div class="fld"><label for="i">Ich interessiere mich für</label><select id="i" name="interesse"><option>Ring</option><option>Trauringe</option><option>Anhänger &amp; Kette</option><option>Ohrschmuck</option><option>Armschmuck</option><option>Manschettenknöpfe</option><option>Eine eigene Idee</option><option>Beratung bei mir zu Hause</option></select></div>
+      <div class="fld"><label for="m">Nachricht*</label><textarea id="m" name="nachricht" required maxlength="2000"></textarea></div>
+      <div class="fld hp" aria-hidden="true"><label>Bitte leer lassen<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="chk"><input type="checkbox" required><span>Ich bin mit der Verwendung meiner Daten zur Bearbeitung meiner Anfrage einverstanden. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
+      <div><button class="btn solid" type="submit">Anfrage senden <span class="arrow"></span></button></div>
+      <p class="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/main.js?v=7"></script>
+</body>
+</html>
